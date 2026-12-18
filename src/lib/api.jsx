@@ -1,6 +1,6 @@
 import axios from "axios";
 
-export const API = process.env.NEXT_PUBLIC_API_URL || "http://127.0.0.1:8000/api";
+export const API = process.env.NEXT_PUBLIC_API_URL || "https://my-shop-backend-1-8036.onrender.com";
 const api = axios.create({ baseURL: API });
 
 api.interceptors.request.use((cfg) => {
